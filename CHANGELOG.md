@@ -14,6 +14,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ## [0.1.2] - 2026-12-03
 
 ### Security
@@ -37,6 +39,7 @@ the notes of the version's GitHub Release.
 - The MAC address of the unit checked before every read and command.
 - Guides in English and French.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-helios/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-helios/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-helios/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-helios/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-helios/releases/tag/v0.1.1
