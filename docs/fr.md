@@ -144,3 +144,5 @@ enregistrée gagne.
 `/data/helios-state.json` contient l’heure de la dernière lecture, l’adresse
 et l’adresse MAC de la centrale, les capteurs externes vus et la garde
 d’arrêt du mode fête. Rien n’est envoyé ailleurs qu’à la centrale.
+
+Helios et son logo sont des marques de Helios Ventilatoren GmbH + Co KG. Cette intégration est non officielle, sans lien avec Helios Ventilatoren GmbH + Co KG ni approuvée par Helios Ventilatoren GmbH + Co KG.

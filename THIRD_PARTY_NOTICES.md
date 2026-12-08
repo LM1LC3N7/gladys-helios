@@ -15,7 +15,6 @@ NUL, two-step reads) follow the Helios document "Funktions- und
 Schnittstellenbeschreibung / Functional and interface description —
 Modbus Gateway TCP/IP" (print no. 82 269-001/09.17), published by Helios
 Ventilatoren GmbH + Co KG on easycontrols.net. No text of it is reproduced.
-Helios is a trademark of its owner; this project is not affiliated with it.
 
 ## eazyctrl
 
@@ -85,3 +84,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+Helios and its logo are trademarks of Helios Ventilatoren GmbH + Co KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Helios Ventilatoren GmbH + Co KG.

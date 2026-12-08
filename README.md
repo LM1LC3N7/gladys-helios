@@ -32,3 +32,5 @@ Modbus TCP has no password: keep the unit on a trusted network.
 
 Apache-2.0 (see [LICENSE](LICENSE)). Third-party notices:
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Helios and its logo are trademarks of Helios Ventilatoren GmbH + Co KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Helios Ventilatoren GmbH + Co KG.

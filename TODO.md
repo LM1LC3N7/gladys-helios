@@ -65,6 +65,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; the Helios Ventilatoren header logo (https://www.heliosventilatoren.de/assets/img/icon-sprite.svg, symbol global.logo, extracted as is to assets/logo.svg); the terms (/de/agb) say nothing about logos; holder read in the footer: © 2026 Helios Ventilatoren GmbH + Co KG.
+
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and `docker_image` (`ghcr.io/lm1lc3n7/gladys-helios:0.1.0`); the
   first patch release gives 0.1.1. The manifest test checks the semver

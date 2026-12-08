@@ -131,3 +131,5 @@ one is dropped: the one saved last wins.
 `/data/helios-state.json` holds the time of the last read, the address and
 MAC address of the unit, the external sensors seen and the party stop
 guard. Nothing is sent anywhere but to the unit.
+
+Helios and its logo are trademarks of Helios Ventilatoren GmbH + Co KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Helios Ventilatoren GmbH + Co KG.
